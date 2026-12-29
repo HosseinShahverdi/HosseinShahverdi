@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.svg">
-  <img src="assets/profile-banner.svg" width="100%" alt="Hossein Shahverdi. Building intelligent systems, and finding out when not to trust them. A terminal sketch shows five sampled curves that agree with each other but drift away from a dashed reference curve.">
+  <source media="(max-width: 600px)" srcset="profile-banner-mobile.svg">
+  <img src="profile-banner.svg" width="100%" alt="Hossein Shahverdi. Building intelligent systems, and finding out when not to trust them. A terminal sketch shows five sampled curves that agree with each other but drift away from a dashed reference curve.">
 </picture>
 
 I'm a research-oriented engineer with an MSc in Electrical Engineering (Telecommunications Systems). I build machine learning and navigation systems, then look for the conditions under which they stop being reliable.
@@ -22,7 +22,7 @@ Two of the projects below ask the same question in different fields: when every 
 
 ## Featured projects
 
-<img src="assets/project-cxr.svg" width="100%" alt="Sketch: columns of five repeated model outputs above a reference. In two outlined columns all five outputs agree and the reference disagrees.">
+<img src="project-cxr.svg" width="100%" alt="Sketch: columns of five repeated model outputs above a reference. In two outlined columns all five outputs agree and the reference disagrees.">
 
 ### Consistent hallucinations in chest X-ray reports
 
@@ -34,7 +34,7 @@ Repository: [cxr-hallucination-uncertainty](https://github.com/HosseinShahverdi/
 
 <br>
 
-<img src="assets/project-fundus.svg" width="100%" alt="Sketch: a predicted contour matches the reference on one training domain and drifts from it on four unseen domains.">
+<img src="project-fundus.svg" width="100%" alt="Sketch: a predicted contour matches the reference on one training domain and drifts from it on four unseen domains.">
 
 ### Fundus segmentation under domain shift
 
@@ -46,7 +46,7 @@ Repository: [fundus-dg-conformal](https://github.com/HosseinShahverdi/fundus-dg-
 
 <br>
 
-<img src="assets/project-gnss.svg" width="100%" alt="Sketch: one faulty satellite is visible because it disagrees with the others. When all satellites share a fault, they agree on a position that is offset from the true one.">
+<img src="project-gnss.svg" width="100%" alt="Sketch: one faulty satellite is visible because it disagrees with the others. When all satellites share a fault, they agree on a position that is offset from the true one.">
 
 ### Consistent faults in GNSS/IMU fusion
 
@@ -60,7 +60,7 @@ Repository: [gnss-fusion](https://github.com/HosseinShahverdi/gnss-fusion)
 
 <br>
 
-<img src="assets/project-cyclegan.svg" width="100%" alt="Sketch: a stack of 2D slices is translated from modality A to modality B by generator G, and back to A by generator F.">
+<img src="project-cyclegan.svg" width="100%" alt="Sketch: a stack of 2D slices is translated from modality A to modality B by generator G, and back to A by generator F.">
 
 ### Dual-CycleGAN for medical image translation
 
@@ -115,11 +115,11 @@ Tools I have used in research and software projects, not a ranking of proficienc
 
 ## GitHub activity
 
-<a href="https://github.com/HosseinShahverdi?tab=repositories"><img src="assets/github-activity.svg" width="100%" alt="GitHub activity: contributions over the last 12 months, longest streak and most-used languages in public repositories."></a>
+<a href="https://github.com/HosseinShahverdi?tab=repositories"><img src="github-activity.svg" width="100%" alt="GitHub activity: contributions over the last 12 months, longest streak and most-used languages in public repositories."></a>
 
 ## Contact
 
 I'm glad to hear from people working on reliable machine learning, medical imaging or navigation.
 
-<a href="https://www.linkedin.com/in/hossein-shahverdi/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn: hossein-shahverdi"></a>
-<a href="https://github.com/HosseinShahverdi"><img src="assets/link-github.svg" height="36" alt="GitHub: HosseinShahverdi"></a>
+<a href="https://www.linkedin.com/in/hossein-shahverdi/"><img src="link-linkedin.svg" height="36" alt="LinkedIn: hossein-shahverdi"></a>
+<a href="https://github.com/HosseinShahverdi"><img src="link-github.svg" height="36" alt="GitHub: HosseinShahverdi"></a>
