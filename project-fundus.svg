@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-labelledby="t d" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+  <title id="t">One training domain, four unseen domains</title>
+  <desc id="d">Conceptual sketch, not data. A predicted contour matches the reference on the training domain and drifts from it on four unseen domains.</desc>
+  <rect x=".75" y=".75" width="838.5" height="148.5" rx="10" fill="#080D0A" stroke="#204B34" stroke-width="1.5"/>
+  <path d="M198 24V126" stroke="#204B34" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <circle cx="96" cy="62" r="42" fill="#111B15" stroke="#39FF88" stroke-width="2"/>
+  <ellipse cx="96" cy="62" rx="22" ry="24" fill="none" stroke="#E5EEE7" stroke-width="1.8"/>
+  <ellipse cx="96" cy="62" rx="22.0" ry="24.0" fill="#00C96B" fill-opacity=".16" stroke="#39FF88" stroke-width="1.8" stroke-dasharray="none"/>
+  <circle cx="300" cy="62" r="42" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <ellipse cx="300" cy="62" rx="22" ry="24" fill="none" stroke="#E5EEE7" stroke-width="1.8"/>
+  <ellipse cx="304" cy="59" rx="24.6" ry="22.8" fill="#00C96B" fill-opacity=".16" stroke="#39FF88" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="452" cy="62" r="42" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <ellipse cx="452" cy="62" rx="22" ry="24" fill="none" stroke="#E5EEE7" stroke-width="1.8"/>
+  <ellipse cx="446" cy="65" rx="19.4" ry="26.4" fill="#00C96B" fill-opacity=".16" stroke="#39FF88" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="604" cy="62" r="42" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <ellipse cx="604" cy="62" rx="22" ry="24" fill="none" stroke="#E5EEE7" stroke-width="1.8"/>
+  <ellipse cx="612" cy="67" rx="26.0" ry="26.9" fill="#00C96B" fill-opacity=".16" stroke="#39FF88" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="756" cy="62" r="42" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <ellipse cx="756" cy="62" rx="22" ry="24" fill="none" stroke="#E5EEE7" stroke-width="1.8"/>
+  <ellipse cx="747" cy="57" rx="17.6" ry="20.6" fill="#00C96B" fill-opacity=".16" stroke="#39FF88" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="68" y="134" font-size="19" fill="#39FF88" textLength="57" lengthAdjust="spacingAndGlyphs" >train</text>
+  <text x="374" y="134" font-size="19" fill="#91A497" textLength="308" lengthAdjust="spacingAndGlyphs" >test on four unseen domains</text>
+</svg>

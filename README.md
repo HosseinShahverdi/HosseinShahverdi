@@ -1,88 +1,125 @@
-# Hossein Shahverdi
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.svg">
+  <img src="assets/profile-banner.svg" width="100%" alt="Hossein Shahverdi. Building intelligent systems, and finding out when not to trust them. A terminal sketch shows five sampled curves that agree with each other but drift away from a dashed reference curve.">
+</picture>
 
-Software engineer with a background spanning machine learning research and full-stack development. Experienced in building scalable applications, training deep learning models, and delivering clean, production-ready code across academic and industry settings.
+I'm a research-oriented engineer with an MSc in Electrical Engineering (Telecommunications Systems). I build machine learning and navigation systems, then look for the conditions under which they stop being reliable.
 
-Areas of interest include applied AI in healthcare and engineering, distributed systems, and modern web architecture.
+Two of the projects below ask the same question in different fields: when every source agrees, is the answer right, or are they all wrong together?
 
-## Connect
+[LinkedIn](https://www.linkedin.com/in/hossein-shahverdi/) &nbsp;/&nbsp; [GitHub](https://github.com/HosseinShahverdi)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hossein-shahverdi/)
+## Research and engineering focus
 
-## Tech Stack
+| Area | What I work on |
+| :--- | :--- |
+| **Trustworthy AI and uncertainty** | When a confidence signal deserves to be believed, and when a prediction should be rejected |
+| **Medical imaging and computer vision** | Segmentation, report analysis and image-to-image translation |
+| **Vision-language models** | Hallucinations that repeat across samples instead of averaging out |
+| **Domain generalization and conformal prediction** | Whether a risk guarantee still holds on data from a new domain |
+| **GNSS/IMU fusion and robust navigation** | Satellite errors that agree with each other and pass as good measurements |
+| **Software engineering** | Full-stack web and mobile applications, and the code behind the experiments |
 
-**Languages**
+## Featured projects
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+<img src="assets/project-cxr.svg" width="100%" alt="Sketch: columns of five repeated model outputs above a reference. In two outlined columns all five outputs agree and the reference disagrees.">
 
-**Frontend & Mobile**
+### Consistent hallucinations in chest X-ray reports
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+Samples five MedGemma-4B reports for each of 900 CheXpert Plus cases, then examines, finding by finding, where repeated generations agree and are still incorrect.
 
-**Backend & APIs**
+`Python` `MedGemma-4B` `CheXpert Plus` `agreement analysis` `selective prediction` `hallucination detection`
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
+Repository: [cxr-hallucination-uncertainty](https://github.com/HosseinShahverdi/cxr-hallucination-uncertainty)
 
-**Databases**
+<br>
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+<img src="assets/project-fundus.svg" width="100%" alt="Sketch: a predicted contour matches the reference on one training domain and drifts from it on four unseen domains.">
 
-**Machine Learning & Data**
+### Fundus segmentation under domain shift
 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
+Trains a U-Net for optic disc and cup segmentation on one of five public fundus domains, then tests whether its uncertainty estimates and conformal risk guarantee survive on the four it has not seen.
 
-**Computer Vision & Graphics**
+`PyTorch` `U-Net` `domain generalization` `uncertainty estimation` `conformal risk control`
 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green)
+Repository: [fundus-dg-conformal](https://github.com/HosseinShahverdi/fundus-dg-conformal)
 
-**Tools**
+<br>
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+<img src="assets/project-gnss.svg" width="100%" alt="Sketch: one faulty satellite is visible because it disagrees with the others. When all satellites share a fault, they agree on a position that is offset from the true one.">
 
-## GitHub Stats
+### Consistent faults in GNSS/IMU fusion
 
-![](https://github-readme-stats.vercel.app/api?username=HosseinShahverdi&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=HosseinShahverdi&theme=blue_navy&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HosseinShahverdi&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Injects faults into a tightly coupled GNSS/IMU factor graph to study why robust losses that handle isolated outliers struggle with errors that are consistent across satellites.
 
-## Trophies
+`GTSAM` `factor graphs` `robust optimization` `GNSS` `IMU`
 
-![](https://github-profile-trophy.vercel.app/?username=HosseinShahverdi&theme=blue_navy&no-frame=false&no-bg=true&margin-w=4)
+> **Preliminary results.** One driving sequence and three fault windows so far, with settings chosen on the same data.
 
-## Top Contributed Repository
+Repository: [gnss-fusion](https://github.com/HosseinShahverdi/gnss-fusion)
 
-![](https://github-contributor-stats.vercel.app/api?username=HosseinShahverdi&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
 
----
+<img src="assets/project-cyclegan.svg" width="100%" alt="Sketch: a stack of 2D slices is translated from modality A to modality B by generator G, and back to A by generator F.">
 
-[![](https://visitcount.itsvg.in/api?id=HosseinShahverdi&icon=0&color=0)](https://visitcount.itsvg.in)
+### Dual-CycleGAN for medical image translation
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Translates medical images between modalities using two generators and two discriminators. The repository is related to a [published study on multi-contrast MRI synthesis](https://doi.org/10.1186/s43055-024-01287-y) that I co-authored.
+
+`TensorFlow 1.x` `GANs` `medical imaging`
+
+> **Scope of the code.** This release processes 2D slices with 2D convolutions. It is not a verified implementation of the 3D architecture described in the paper.
+
+Repository: [3D-Dual-CycleGAN](https://github.com/HosseinShahverdi/3D-Dual-CycleGAN)
+
+## Technology
+
+Tools I have used in research and software projects, not a ranking of proficiency.
+
+**Programming languages**
+
+![Python](https://img.shields.io/badge/Python-111B15?style=flat-square&logo=python&logoColor=39FF88)
+![TypeScript](https://img.shields.io/badge/TypeScript-111B15?style=flat-square&logo=typescript&logoColor=39FF88)
+![JavaScript](https://img.shields.io/badge/JavaScript-111B15?style=flat-square&logo=javascript&logoColor=39FF88)
+![PHP](https://img.shields.io/badge/PHP-111B15?style=flat-square&logo=php&logoColor=39FF88)
+
+**Machine learning and deep learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-111B15?style=flat-square&logo=pytorch&logoColor=39FF88)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-111B15?style=flat-square&logo=tensorflow&logoColor=39FF88)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-111B15?style=flat-square&logo=scikitlearn&logoColor=39FF88)
+![Transformers](https://img.shields.io/badge/Transformers-111B15?style=flat-square&logo=huggingface&logoColor=39FF88)
+![NumPy](https://img.shields.io/badge/NumPy-111B15?style=flat-square&logo=numpy&logoColor=39FF88)
+
+**Computer vision and medical imaging**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-111B15?style=flat-square&logo=opencv&logoColor=39FF88)
+![SimpleITK](https://img.shields.io/badge/SimpleITK-111B15?style=flat-square&labelColor=111B15)
+![NiBabel](https://img.shields.io/badge/NiBabel-111B15?style=flat-square&labelColor=111B15)
+
+**Frontend and backend development**
+
+![React](https://img.shields.io/badge/React-111B15?style=flat-square&logo=react&logoColor=39FF88)
+![Next.js](https://img.shields.io/badge/Next.js-111B15?style=flat-square&logo=nextdotjs&logoColor=39FF88)
+![Flutter](https://img.shields.io/badge/Flutter-111B15?style=flat-square&logo=flutter&logoColor=39FF88)
+![Node.js](https://img.shields.io/badge/Node.js-111B15?style=flat-square&logo=nodedotjs&logoColor=39FF88)
+![Laravel](https://img.shields.io/badge/Laravel-111B15?style=flat-square&logo=laravel&logoColor=39FF88)
+
+**Databases and tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-111B15?style=flat-square&logo=mysql&logoColor=39FF88)
+![MongoDB](https://img.shields.io/badge/MongoDB-111B15?style=flat-square&logo=mongodb&logoColor=39FF88)
+![Git](https://img.shields.io/badge/Git-111B15?style=flat-square&logo=git&logoColor=39FF88)
+![GTSAM](https://img.shields.io/badge/GTSAM-111B15?style=flat-square&labelColor=111B15)
+![LaTeX](https://img.shields.io/badge/LaTeX-111B15?style=flat-square&logo=latex&logoColor=39FF88)
+
+## GitHub activity
+
+<a href="https://github.com/HosseinShahverdi?tab=repositories"><img src="assets/github-activity.svg" width="100%" alt="GitHub activity: contributions over the last 12 months, longest streak and most-used languages in public repositories."></a>
+
+## Contact
+
+I'm glad to hear from people working on reliable machine learning, medical imaging or navigation.
+
+<a href="https://www.linkedin.com/in/hossein-shahverdi/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn: hossein-shahverdi"></a>
+<a href="https://github.com/HosseinShahverdi"><img src="assets/link-github.svg" height="36" alt="GitHub: HosseinShahverdi"></a>

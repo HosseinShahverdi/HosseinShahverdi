@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-labelledby="t d" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+  <title id="t">Slice-wise cycle-consistent translation</title>
+  <desc id="d">Conceptual sketch. A stack of 2D slices from modality A is translated to modality B by generator G and back to A by generator F.</desc>
+  <rect x=".75" y=".75" width="838.5" height="148.5" rx="10" fill="#080D0A" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="121" y="15" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="112" y="22" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="103" y="29" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="94" y="36" width="72" height="72" rx="4" fill="#111B15" stroke="#39FF88" stroke-width="1.5"/>
+  <ellipse cx="130" cy="72" rx="22" ry="27" fill="none" fill-opacity=".22" stroke="#E5EEE7" stroke-width="1.8"/>
+  <path d="M130 50V94M121 64q-7 8 0 17M139 64q7 8 0 17" fill="none" stroke="#E5EEE7" stroke-width="1.5"/>
+  <path d="M212 72H344m-9 -6l9 6l-9 6" fill="none" stroke="#91A497" stroke-width="1.8"/>
+  <text x="272" y="58" font-size="19" fill="#E5EEE7" textLength="11" lengthAdjust="spacingAndGlyphs" >G</text>
+  <rect x="391" y="15" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="382" y="22" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="373" y="29" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="364" y="36" width="72" height="72" rx="4" fill="#111B15" stroke="#39FF88" stroke-width="1.5"/>
+  <ellipse cx="400" cy="72" rx="22" ry="27" fill="#00C96B" fill-opacity=".22" stroke="#39FF88" stroke-width="1.8"/>
+  <path d="M400 50V94M391 64q-7 8 0 17M409 64q7 8 0 17" fill="none" stroke="#39FF88" stroke-width="1.5"/>
+  <path d="M482 72H614m-9 -6l9 6l-9 6" fill="none" stroke="#91A497" stroke-width="1.8"/>
+  <text x="542" y="58" font-size="19" fill="#E5EEE7" textLength="11" lengthAdjust="spacingAndGlyphs" >F</text>
+  <rect x="661" y="15" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="652" y="22" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="643" y="29" width="72" height="72" rx="4" fill="#111B15" stroke="#204B34" stroke-width="1.5"/>
+  <rect x="634" y="36" width="72" height="72" rx="4" fill="#111B15" stroke="#39FF88" stroke-width="1.5"/>
+  <ellipse cx="670" cy="72" rx="22" ry="27" fill="none" fill-opacity=".22" stroke="#E5EEE7" stroke-width="1.8"/>
+  <path d="M670 50V94M661 64q-7 8 0 17M679 64q7 8 0 17" fill="none" stroke="#E5EEE7" stroke-width="1.5"/>
+  <text x="90" y="136" font-size="19" fill="#91A497" textLength="80" lengthAdjust="spacingAndGlyphs" >input A</text>
+  <text x="337" y="136" font-size="19" fill="#91A497" textLength="125" lengthAdjust="spacingAndGlyphs" >synthetic B</text>
+  <text x="607" y="136" font-size="19" fill="#91A497" textLength="125" lengthAdjust="spacingAndGlyphs" >recovered A</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+<title id="t">GitHub activity: see the repositories tab for current work</title>
+<rect x=".75" y=".75" width="838.5" height="148.5" rx="10" fill="#080D0A" stroke="#204B34" stroke-width="1.5"/>
+<text x="28" y="66" font-size="24" fill="#39FF88" text-anchor="start">$</text>
+<text x="56" y="66" font-size="24" fill="#E5EEE7" text-anchor="start">git log --author=HosseinShahverdi</text>
+<text x="28" y="104" font-size="20" fill="#91A497" text-anchor="start">Browse current work in the repositories tab</text>
+</svg>
